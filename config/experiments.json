@@ -1,0 +1,70 @@
+{
+  "experiments": [
+    {
+      "id": "checkout_flow",
+      "description": "Testing a simplified checkout flow against the current one",
+      "enabled": true,
+      "variants": [
+        {
+          "name": "control",
+          "weight": 50,
+          "config": {
+            "steps": 3,
+            "show_progress_bar": false
+          }
+        },
+        {
+          "name": "simplified_checkout",
+          "weight": 50,
+          "config": {
+            "steps": 1,
+            "show_progress_bar": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "homepage_banner",
+      "description": "Testing a promotional banner on the homepage",
+      "enabled": true,
+      "variants": [
+        {
+          "name": "control",
+          "weight": 60,
+          "config": {
+            "show_banner": false
+          }
+        },
+        {
+          "name": "promo_banner",
+          "weight": 40,
+          "config": {
+            "show_banner": true,
+            "banner_text": "Limited time offer!"
+          }
+        }
+      ]
+    },
+    {
+      "id": "search_algorithm",
+      "description": "Testing a new ranking algorithm in search results",
+      "enabled": false,
+      "variants": [
+        {
+          "name": "control",
+          "weight": 50,
+          "config": {
+            "algorithm": "v1"
+          }
+        },
+        {
+          "name": "new_ranking",
+          "weight": 50,
+          "config": {
+            "algorithm": "v2"
+          }
+        }
+      ]
+    }
+  ]
+}
